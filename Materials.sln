@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Materials", "Materials.csproj", "{82616A5E-CEFB-48BE-AE72-3B1912CA559E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{82616A5E-CEFB-48BE-AE72-3B1912CA559E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{82616A5E-CEFB-48BE-AE72-3B1912CA559E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{82616A5E-CEFB-48BE-AE72-3B1912CA559E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{82616A5E-CEFB-48BE-AE72-3B1912CA559E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {59EECB69-F12D-41E8-A1B7-1CD0B2B83AB2}
+	EndGlobalSection
+EndGlobal
